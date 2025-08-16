@@ -7,7 +7,7 @@ import TestimonialCarousel from '@/components/testimonial-carousel';
 import ContactForm from '@/components/contact-form';
 import SectionHeading from '@/components/section-heading';
 import { Card, CardContent } from '@/components/ui/card';
-import { CheckCircle } from 'lucide-react';
+import { CheckCircle, MapPin } from 'lucide-react';
 
 export default function Home() {
   const aboutPoints = [
@@ -109,11 +109,41 @@ export default function Home() {
 
         <section id="contact" className="py-16 lg:py-24">
           <div className="container mx-auto px-4">
-            <SectionHeading title="Get In Touch" subtitle="We're Here to Help You Shine" />
-            <Card className="max-w-2xl mx-auto mt-8 p-6 md:p-8 shadow-xl border-2 border-primary/10">
-              <p className="text-center text-muted-foreground mb-6">Have a question or a special request? Visit us at Gandhipuram, Coimbatore, or fill out the form below and we'll get back to you as soon as possible.</p>
-              <ContactForm />
-            </Card>
+            <SectionHeading title="Get In Touch" subtitle="Visit Us or Send a Message" />
+            <div className="max-w-6xl mx-auto mt-12 grid md:grid-cols-2 gap-12">
+              <Card className="p-6 md:p-8 shadow-xl border-2 border-primary/10">
+                 <h3 className="text-2xl font-bold text-primary mb-4">Contact Form</h3>
+                <p className="text-muted-foreground mb-6">Have a question or a special request? Fill out the form below and we'll get back to you as soon as possible.</p>
+                <ContactForm />
+              </Card>
+              <div className="flex flex-col">
+                <Card className="p-6 md:p-8 shadow-xl border-2 border-primary/10 flex-grow">
+                   <h3 className="text-2xl font-bold text-primary mb-4 flex items-center gap-2">
+                     <MapPin className="h-7 w-7"/> 
+                     Our Location
+                   </h3>
+                  <p className="text-muted-foreground mb-4">
+                    Visit us at our showroom in the heart of Coimbatore to explore our collections in person.
+                  </p>
+                  <address className="not-italic text-foreground/90 font-semibold mb-4">
+                    Shakthi Gold Jewellery<br/>
+                    Gandhipuram, Coimbatore, Tamil Nadu
+                  </address>
+                  <div className="aspect-w-16 aspect-h-9 rounded-lg overflow-hidden border">
+                     <iframe 
+                      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15665.71375338677!2d76.96345094999999!3d11.00551845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba859a49c4f1145%3A0x6c6469499709f13!2sGandhipuram%2C%20Coimbatore%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                      width="100%" 
+                      height="100%" 
+                      style={{ border:0 }} 
+                      allowFullScreen={true}
+                      loading="lazy" 
+                      referrerPolicy="no-referrer-when-downgrade"
+                      title="Shakthi Gold Jewellery Location"
+                    ></iframe>
+                  </div>
+                </Card>
+              </div>
+            </div>
           </div>
         </section>
       </main>
