@@ -13,7 +13,7 @@ export const products: Product[] = [
   {
     id: 1,
     name: 'Grand Temple Bridal Set',
-    price: 4500,
+    price: 360000,
     category: 'Bridal Jewellery',
     material: 'Gold',
     description: 'A magnificent 22k gold bridal set inspired by temple architecture, featuring intricate carvings and semi-precious stones. The epitome of tradition and grandeur for a bride\'s special day.',
@@ -23,7 +23,7 @@ export const products: Product[] = [
   {
     id: 2,
     name: 'Minimalist Gold Hoops',
-    price: 350,
+    price: 28000,
     category: 'Daily Wear Gold',
     material: 'Gold',
     description: 'Elegant and lightweight 18k gold hoops, perfect for adding a touch of sophistication to your everyday look. Simple, yet undeniably chic.',
@@ -33,7 +33,7 @@ export const products: Product[] = [
   {
     id: 3,
     name: 'Antique Peacock Jhumkas',
-    price: 1200,
+    price: 96000,
     category: 'Antique Jewellery',
     material: 'Gold',
     description: 'Stunning antique-finish jhumkas crafted in 22k gold, designed in the shape of a peacock with intricate details and ruby-emerald embellishments. A timeless piece of art.',
@@ -43,7 +43,7 @@ export const products: Product[] = [
   {
     id: 4,
     name: 'Geometric Gold Pendant',
-    price: 550,
+    price: 44000,
     category: 'Contemporary Designs',
     material: 'Gold',
     description: 'A sleek and modern 18k gold pendant featuring a clean geometric design. This versatile piece is perfect for the modern woman who appreciates minimalist aesthetics.',
@@ -53,7 +53,7 @@ export const products: Product[] = [
   {
     id: 5,
     name: 'Royal Kasumala Necklace',
-    price: 3800,
+    price: 304000,
     category: 'Bridal Jewellery',
     material: 'Gold',
     description: 'A traditional Kasumala or coin necklace made from 22k gold, featuring goddess Lakshmi engravings on each coin. This heritage piece is a symbol of prosperity and a must-have for brides.',
@@ -63,7 +63,7 @@ export const products: Product[] = [
   {
     id: 6,
     name: 'Simple Gold Chain',
-    price: 950,
+    price: 76000,
     category: 'Daily Wear Gold',
     material: 'Gold',
     description: 'A classic and durable 22k gold chain that is perfect for daily wear. It can be worn alone or with a pendant for a personalized touch.',
@@ -73,7 +73,7 @@ export const products: Product[] = [
   {
     id: 7,
     name: 'Vintage Mango Haram',
-    price: 2800,
+    price: 224000,
     category: 'Antique Jewellery',
     material: 'Gold',
     description: 'A beautiful antique mango-motif long necklace (haram) in 22k gold, studded with precious stones. This design has been cherished for generations for its cultural significance.',
@@ -83,7 +83,7 @@ export const products: Product[] = [
   {
     id: 8,
     name: 'Rose Gold Wave Ring',
-    price: 480,
+    price: 38400,
     category: 'Contemporary Designs',
     material: 'Gold',
     description: 'A chic and stylish ring crafted in 18k rose gold, featuring a delicate wave design. It represents a blend of modern fashion with timeless materials.',

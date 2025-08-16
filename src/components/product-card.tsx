@@ -27,7 +27,7 @@ export default function ProductCard({ product, onViewDetails }: ProductCardProps
       <CardContent className="p-4">
         <CardTitle className="text-lg font-bold truncate">{product.name}</CardTitle>
         <p className="text-primary font-semibold text-xl mt-2">
-          ${product.price.toLocaleString()}
+          ₹{product.price.toLocaleString('en-IN')}
         </p>
       </CardContent>
       <CardFooter className="p-4 pt-0">

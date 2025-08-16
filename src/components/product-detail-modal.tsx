@@ -31,7 +31,7 @@ export default function ProductDetailModal({ product, isOpen, onOpenChange }: Pr
             </DialogHeader>
             <div className="mt-6">
               <p className="text-4xl font-bold text-primary mb-6">
-                ${product.price.toLocaleString()}
+                ₹{product.price.toLocaleString('en-IN')}
               </p>
               <Button size="lg" className="w-full bg-accent hover:bg-accent/90 text-accent-foreground shadow-lg">
                 <ShoppingCart className="mr-2 h-5 w-5" />
