@@ -17,7 +17,7 @@ export const products: Product[] = [
     category: 'Bridal Jewellery',
     material: 'Gold',
     description: 'A magnificent 22k gold bridal set inspired by temple architecture, featuring intricate carvings and semi-precious stones. The epitome of tradition and grandeur for a bride\'s special day.',
-    image: 'https://placehold.co/600x600',
+    image: 'https://images.unsplash.com/photo-1641666017729-f2d414711372?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxHcmFuZCUyMFRlbXBsZSUyMEJyaWRhbCUyMFNldHxlbnwwfHx8fDE3NTUzNDM2NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'gold bridal necklace',
   },
   {
