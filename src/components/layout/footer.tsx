@@ -10,7 +10,7 @@ export default function Footer() {
              <Logo className="h-9 w-auto text-primary" />
           </div>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Ganesh Gems. All rights reserved.
+            © {new Date().getFullYear()} Shakthi Gold Jewellery. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors">

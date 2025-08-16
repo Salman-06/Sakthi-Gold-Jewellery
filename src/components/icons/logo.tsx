@@ -4,8 +4,8 @@ export function Logo(props: SVGProps<SVGSVGElement>) {
   return (
     <svg 
       xmlns="http://www.w3.org/2000/svg" 
-      viewBox="0 0 180 40"
-      width="180"
+      viewBox="0 0 250 40"
+      width="250"
       height="40"
       {...props}
     >
@@ -19,7 +19,7 @@ export function Logo(props: SVGProps<SVGSVGElement>) {
         fontSize="28" 
         fill="currentColor"
       >
-        Ganesh Gems
+        Shakthi Gold Jewellery
       </text>
     </svg>
   );
