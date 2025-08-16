@@ -47,7 +47,7 @@ export const products: Product[] = [
     category: 'Necklaces',
     material: 'Gold',
     description: 'An exquisite choker necklace featuring freshwater pearls set in 18k gold. A perfect blend of classic elegance and modern style.',
-    image: 'https://images.unsplash.com/photo-1616964829390-a3908f51b92e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZWFybCUyMG5lY2tsYWNlfGVufDB8fHx8fDE3NTU1NjY5MDl8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1722410180670-b6d5a2e704fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxM3x8UGVhcmwlMjBhbmQlMjBHb2xkJTIwQ2hva2VyJTIwbmVja2xhY2V8ZW58MHx8fHwxNzU1MzUxMTQwfDA&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'pearl necklace',
   },
   {
@@ -57,7 +57,7 @@ export const products: Product[] = [
     category: 'Chains',
     material: 'Gold',
     description: 'A timeless 22k gold Figaro chain, known for its pattern of alternating small and large links. A versatile piece for any occasion.',
-    image: 'https://images.unsplash.com/photo-1616472626284-9a374624157c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnb2xkJTIwY2hhaW58ZW58MHx8fHwxNzU1NTY2OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1600024914867-d3348f8c74e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxDbGFzc2ljJTIwRmlnYXJvJTIwQ2hhaW58ZW58MHx8fHwxNzU1MzUxMTY1fDA&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'gold chain',
   },
   {
@@ -67,7 +67,7 @@ export const products: Product[] = [
     category: 'Chains',
     material: 'Gold',
     description: 'A modern and durable 18k gold box chain. Its smooth, four-sided design gives it a sleek and polished look, perfect for daily wear.',
-    image: 'https://images.unsplash.com/photo-1591875136248-348547201c10?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnb2xkJTIwY2hhaW58ZW58MHx8fHwxNzU1NTY2OTY5fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1648370419255-b265731f6450?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxTbGVlayUyMEJveCUyMENoYWlufGVufDB8fHx8MTc1NTM1MTE4N3ww&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'sleek chain',
   },
   {
