@@ -27,7 +27,7 @@ export const products: Product[] = [
     category: 'Daily Wear Gold',
     material: 'Gold',
     description: 'Elegant and lightweight 18k gold hoops, perfect for adding a touch of sophistication to your everyday look. Simple, yet undeniably chic.',
-    image: 'https://placehold.co/600x600',
+    image: 'https://images.unsplash.com/photo-1668677114345-437b9b697933?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxNaW5pbWFsaXN0JTIwR29sZCUyMEhvb3BzfGVufDB8fHx8MTc1NTM0NDU1NXww&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'gold hoop earrings',
   },
   {
