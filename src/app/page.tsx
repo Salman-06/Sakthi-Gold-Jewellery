@@ -34,7 +34,7 @@ export default function Home() {
         <section className="relative text-center py-20 lg:py-32 bg-gradient-to-b from-secondary to-background overflow-hidden">
           <div className="absolute inset-0 opacity-10">
             <Image 
-              src="https://placehold.co/1920x1080" 
+              src="https://images.unsplash.com/photo-1599256038207-baff51528c31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbGVnYW50JTIwZ29sZCUyMHBhdHRlcm58ZW58MHx8fHwxNzU1NTcwNzY4fDA&ixlib=rb-4.1.0&q=80&w=1080" 
               alt="elegant background pattern" 
               fill 
               style={{ objectFit: 'cover' }} 
@@ -69,7 +69,7 @@ export default function Home() {
                 </ul>
               </div>
               <div>
-                 <Image src="https://placehold.co/600x600" alt="Inside the jewellery store" width={600} height={600} className="rounded-lg shadow-xl" data-ai-hint="jewellery store interior" />
+                 <Image src="https://images.unsplash.com/photo-1512163143273-bde0e3cc7407?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxqZXdlbGxlcnklMjB8ZW58MHx8fHwxNzU1MzQzNjU2fDA&ixlib=rb-4.1.0&q=80&w=1080" alt="Inside the jewellery store" width={600} height={600} className="rounded-lg shadow-xl" data-ai-hint="jewellery store interior" />
               </div>
             </div>
           </div>
