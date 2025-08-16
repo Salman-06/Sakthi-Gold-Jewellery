@@ -6,6 +6,7 @@ import { cn } from '@/lib/utils';
 import { Logo } from '@/components/icons/logo';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '#about', label: 'About Us' },
@@ -37,7 +38,8 @@ export default function Header() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2" onClick={() => setIsMenuOpen(false)}>
-            <Logo className="h-10 w-auto text-primary" />
+            <Image src="https://placehold.co/40x40.png" alt="Shakthi Gold Jewellery Logo" width={40} height={40} data-ai-hint="logo jewellery" />
+            <span className="font-headline text-2xl text-primary">Shakthi Gold Jewellery</span>
           </Link>
           
           <nav className="hidden md:flex items-center gap-6">
