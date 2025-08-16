@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Ganesh Gems',
-  description: 'Exquisite Jewelry for Every Occasion',
+  title: 'Shakthi Gold Jewellery',
+  description: 'Where Tradition Meets Timeless Elegance',
 };
 
 export default function RootLayout({

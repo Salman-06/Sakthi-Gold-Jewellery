@@ -24,10 +24,6 @@ export default function ProductDetailModal({ product, isOpen, onOpenChange }: Pr
               <DialogTitle className="text-3xl font-bold text-primary mb-2">{product.name}</DialogTitle>
               <div className="flex gap-2 mb-4">
                 <Badge variant="secondary">{product.category}</Badge>
-                <Badge variant="secondary" className="bg-primary/10 text-primary border-primary/20">
-                  <Gem className="h-3 w-3 mr-1" />
-                  {product.material}
-                </Badge>
               </div>
               <DialogDescription className="text-base text-foreground/80 text-left">
                 {product.description}

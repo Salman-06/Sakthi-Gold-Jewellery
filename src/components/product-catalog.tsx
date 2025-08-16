@@ -9,28 +9,25 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Search } from 'lucide-react';
 
 const categories = ['All', ...Array.from(new Set(products.map(p => p.category)))];
-const materials = ['All', ...Array.from(new Set(products.map(p => p.material)))];
 
 export default function ProductCatalog() {
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedCategory, setSelectedCategory] = useState('All');
-  const [selectedMaterial, setSelectedMaterial] = useState('All');
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
 
   const filteredProducts = useMemo(() => {
     return products.filter(product => {
       return (
         product.name.toLowerCase().includes(searchTerm.toLowerCase()) &&
-        (selectedCategory === 'All' || product.category === selectedCategory) &&
-        (selectedMaterial === 'All' || product.material === selectedMaterial)
+        (selectedCategory === 'All' || product.category === selectedCategory)
       );
     });
-  }, [searchTerm, selectedCategory, selectedMaterial]);
+  }, [searchTerm, selectedCategory]);
 
   return (
     <div>
-      <div className="mb-8 p-4 bg-secondary/30 rounded-lg">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+      <div className="mb-8 p-4 bg-background/50 rounded-lg">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
             <Input
@@ -48,16 +45,6 @@ export default function ProductCatalog() {
             <SelectContent>
               {categories.map(category => (
                 <SelectItem key={category} value={category}>{category}</SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
-          <Select value={selectedMaterial} onValueChange={setSelectedMaterial}>
-            <SelectTrigger>
-              <SelectValue placeholder="Filter by material" />
-            </SelectTrigger>
-            <SelectContent>
-              {materials.map(material => (
-                <SelectItem key={material} value={material}>{material}</SelectItem>
               ))}
             </SelectContent>
           </Select>

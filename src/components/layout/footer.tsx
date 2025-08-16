@@ -8,10 +8,10 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="flex items-center gap-2">
             <Logo className="h-8 w-8 text-primary" />
-            <span className="font-headline text-2xl text-primary">Ganesh Gems</span>
+            <span className="font-headline text-2xl text-primary">Shakthi Gold Jewellery</span>
           </div>
           <p className="text-sm text-muted-foreground">
-            © {new Date().getFullYear()} Ganesh Gems. All rights reserved.
+            © {new Date().getFullYear()} Shakthi Gold Jewellery. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <a href="#" className="text-muted-foreground hover:text-primary transition-colors">

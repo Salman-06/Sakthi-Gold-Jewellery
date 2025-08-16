@@ -8,8 +8,9 @@ import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const navLinks = [
-  { href: '#catalog', label: 'Collection' },
-  { href: '#ai-tool', label: 'AI Optimizer' },
+  { href: '#about', label: 'About Us' },
+  { href: '#catalog', label: 'Collections' },
+  { href: '#why-us', label: 'Why Choose Us' },
   { href: '#testimonials', label: 'Testimonials' },
   { href: '#contact', label: 'Contact' },
 ];
@@ -37,7 +38,7 @@ export default function Header() {
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2" onClick={() => setIsMenuOpen(false)}>
             <Logo className="h-10 w-10 text-primary" />
-            <span className="font-headline text-3xl text-primary hidden sm:inline">Ganesh Gems</span>
+            <span className="font-headline text-3xl text-primary hidden sm:inline">Shakthi Gold</span>
           </Link>
           
           <nav className="hidden md:flex items-center gap-6">
