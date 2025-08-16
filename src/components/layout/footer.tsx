@@ -10,7 +10,7 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-8">
         <div className="flex flex-col md:flex-row justify-between items-center gap-6">
           <Link href="/" className="flex items-center gap-2">
-            <Image src="https://placehold.co/40x40.png" alt="Shakthi Gold Jewellery Logo" width={36} height={36} data-ai-hint="logo jewellery" />
+            <Image src="/s-logo.png" alt="Shakthi Gold Jewellery Logo" width={150} height={150} data-ai-hint="logo jewellery" />
             <span className="font-headline text-xl text-primary">Shakthi Gold Jewellery</span>
           </Link>
           <p className="text-sm text-muted-foreground">
