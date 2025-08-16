@@ -37,8 +37,7 @@ export default function Header() {
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2" onClick={() => setIsMenuOpen(false)}>
-            <Logo className="h-10 w-10 text-primary" />
-            <span className="font-headline text-3xl text-primary hidden sm:inline">Shakthi Gold</span>
+            <Logo className="h-10 w-auto text-primary" />
           </Link>
           
           <nav className="hidden md:flex items-center gap-6">

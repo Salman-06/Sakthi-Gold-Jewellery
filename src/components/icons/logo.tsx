@@ -4,24 +4,23 @@ export function Logo(props: SVGProps<SVGSVGElement>) {
   return (
     <svg 
       xmlns="http://www.w3.org/2000/svg" 
-      viewBox="0 0 24 24" 
-      fill="none" 
-      stroke="currentColor" 
-      strokeWidth="2" 
-      strokeLinecap="round" 
-      strokeLinejoin="round"
+      viewBox="0 0 180 40"
+      width="180"
+      height="40"
       {...props}
     >
-      <path d="M12 2L2 7l10 5 10-5-10-5z" fill="currentColor" fillOpacity="0.2" />
-      <path d="M2 7l10 5v10L2 17V7z" fill="currentColor" fillOpacity="0.5" />
-      <path d="M12 12l10 5v-5l-10-5v5z" fill="currentColor" fillOpacity="0.3" />
-      <path d="M22 7l-10 5v10l10-5V7z" fill="currentColor" fillOpacity="0.8" />
-      <path d="M12 22L2 17" />
-      <path d="M22 17L12 22" />
-      <path d="M12 12v10" />
-      <path d="M2 7l10 5" />
-      <path d="M22 7l-10 5" />
-      <path d="M12 2v10" />
+      <path d="M20 5 L5 20 L20 35 L35 20 Z" fill="currentColor" fillOpacity="0.7" />
+      <path d="M20 5 L5 20 L20 35" stroke="currentColor" strokeWidth="1.5" fill="none" />
+      <path d="M20 5 L35 20 L20 35" stroke="currentColor" strokeWidth="1.5" fill="none" />
+      <text 
+        x="45" 
+        y="28" 
+        fontFamily="Mrs Saint Delafield, cursive" 
+        fontSize="28" 
+        fill="currentColor"
+      >
+        Ganesh Gems
+      </text>
     </svg>
   );
 }
