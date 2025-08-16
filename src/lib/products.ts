@@ -17,7 +17,7 @@ export const products: Product[] = [
     category: 'Rings',
     material: 'Gold',
     description: 'An elegant 18k white gold solitaire ring, featuring a brilliant-cut diamond. A timeless symbol of love and sophistication.',
-    image: 'https://images.unsplash.com/photo-1605100804763-1f8a8b2771c3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzb2xpdGFpcmUlMjBkaWFtb25kJTIwcmluZ3xlbnwwfHx8fDE3NTU1NjY2NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1742240439165-60790db1ee93?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxTb2xpdGFpcmUlMjBEaWFtb25kJTIwUmluZ3xlbnwwfHx8fDE3NTUzNTA5NTh8MA&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'diamond ring',
   },
   {
@@ -27,7 +27,7 @@ export const products: Product[] = [
     category: 'Rings',
     material: 'Gold',
     description: 'A beautifully crafted 22k gold band with intricate antique carvings. Perfect for those who appreciate traditional designs.',
-    image: 'https://images.unsplash.com/photo-1627293563402-23c71b12581d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbnRpcXVlJTIwZ29sZCUyMHJpbmd8ZW58MHx8fHwxNzU1NTY2NzMwfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1708221382764-299d9e3ad257?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbnRpcXVlJTIwZ29sZCUyMGJhbmdsZXxlbnwwfHx8fDE3NTU1NjgwNDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'gold band',
   },
   {
