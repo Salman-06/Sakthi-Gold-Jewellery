@@ -27,7 +27,7 @@ export const products: Product[] = [
     category: 'Rings',
     material: 'Gold',
     description: 'A beautifully crafted 22k gold band with intricate antique carvings. Perfect for those who appreciate traditional designs.',
-    image: 'https://images.unsplash.com/photo-1708221382764-299d9e3ad257?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhbnRpcXVlJTIwZ29sZCUyMGJhbmdsZXxlbnwwfHx8fDE3NTU1NjgwNDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1708221382764-299d9e3ad257?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxN3x8QW50aXF1ZSUyMEdvbGQlMjBCYW5kfGVufDB8fHx8MTc1NTM1MTAyMXww&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'gold band',
   },
   {
@@ -77,7 +77,7 @@ export const products: Product[] = [
     category: 'Bracelets',
     material: 'Gold',
     description: 'A luxurious 18k white gold tennis bracelet, lined with a continuous strand of brilliant diamonds. The ultimate statement of elegance.',
-    image: 'https://images.unsplash.com/photo-1587397076833-3c6c13d86289?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkaWFtb25kJTIwYnJhY2VsZXR8ZW58MHx8fHwxNzU1NTY3MDc2fDA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1716537817238-13298c24016f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxEaWFtb25kJTIwVGVubmlzJTIwQnJhY2VsZXR8ZW58MHx8fHwxNzU1MzUxMjcyfDA&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'diamond bracelet',
   },
   {
@@ -87,7 +87,7 @@ export const products: Product[] = [
     category: 'Bracelets',
     material: 'Gold',
     description: 'A traditional 22k gold bangle with intricate hand-engraved details. This timeless piece can be worn alone or stacked for a richer look.',
-    image: 'https://images.unsplash.com/photo-1611652022417-a57c57c5a91d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnb2xkJTIwYmFuZ2xlfGVufDB8fHx8fDE3NTU1NjcxMTl8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    image: 'https://images.unsplash.com/photo-1606293926249-ed22e446d476?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxOXx8RW5ncmF2ZWQlMjBHb2xkJTIwQmFuZ2xlfGVufDB8fHx8MTc1NTM1MTI4NXww&ixlib=rb-4.1.0&q=80&w=1080',
     aiHint: 'gold bangle',
   },
 ];
